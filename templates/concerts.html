@@ -12,9 +12,9 @@
     </tr>
   </thead>
   <tbody>
-    {% for concert in concerts %}
+    {% for concert in concert_lst %}
     <tr>
-      <th scope="row" hidden>{{ concert.id }}</th>
+      <th scope="row" hidden>{{ concert.concert.id }}</th>
       <th>{{ concert.concert.date }}</th>
       <td>{{ concert.concert.concert_name }}</td>
       <td>{{ concert.concert.duration }} hr</td>
